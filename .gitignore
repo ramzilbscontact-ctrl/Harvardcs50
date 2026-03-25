@@ -1,0 +1,8 @@
+*.o
+*.out
+*.dSYM/
+__pycache__/
+*.pyc
+flask_session/
+*.db
+.env
