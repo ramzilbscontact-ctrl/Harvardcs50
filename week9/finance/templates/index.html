@@ -1,0 +1,44 @@
+<!-- Template du portefeuille - herite du layout de base -->
+{% extends "layout.html" %}
+
+{% block main %}
+<!-- Titre de la section portefeuille -->
+<h2>Portfolio</h2>
+<!-- Tableau affichant les actions detenues par l'utilisateur -->
+<table>
+    <!-- En-tete du tableau avec les colonnes -->
+    <thead>
+        <tr>
+            <th>Symbol</th>
+            <th>Shares</th>
+            <th>Price</th>
+            <th>TOTAL</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Boucle Jinja2 : parcourir chaque position du portefeuille -->
+        {% for holding in holdings %}
+        <tr>
+            <!-- Symbole boursier de l'action -->
+            <td>{{ holding.symbol }}</td>
+            <!-- Nombre de parts detenues -->
+            <td>{{ holding.shares }}</td>
+            <!-- Prix unitaire formate en dollars avec le filtre usd -->
+            <td>{{ holding.price | usd }}</td>
+            <!-- Valeur totale de cette position -->
+            <td>{{ holding.total | usd }}</td>
+        </tr>
+        {% endfor %}
+        <!-- Ligne affichant le solde en liquidites -->
+        <tr class="total-row">
+            <td colspan="3">Cash</td>
+            <td>{{ cash | usd }}</td>
+        </tr>
+        <!-- Ligne affichant le total general (actions + liquidites) -->
+        <tr class="total-row">
+            <td colspan="3"><strong>TOTAL</strong></td>
+            <td><strong>{{ grand_total | usd }}</strong></td>
+        </tr>
+    </tbody>
+</table>
+{% endblock %}

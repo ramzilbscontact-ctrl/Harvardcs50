@@ -1,0 +1,80 @@
+/* ===========================================
+   Feuille de styles pour l'application Birthdays
+   CS50 Semaine 9 - Flask
+   =========================================== */
+
+/* Styles de base du corps */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f0f0; /* Fond gris clair */
+    margin: 0;
+}
+
+/* En-tete de la page avec fond bleu */
+.header {
+    background-color: #477bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Conteneur principal centre */
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Sections (formulaire et tableau) avec fond blanc et ombre */
+.section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Ombre legere */
+}
+
+/* Formulaire en disposition flex avec retour a la ligne */
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* Permet aux elements de passer a la ligne */
+}
+
+/* Champs de saisie du formulaire */
+input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    flex: 1; /* Prend l'espace disponible */
+    min-width: 100px; /* Largeur minimale pour eviter l'ecrasement */
+}
+
+/* Bouton d'ajout */
+button {
+    padding: 8px 20px;
+    background-color: #477bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Tableau des anniversaires */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Fusionner les bordures des cellules */
+}
+
+/* Cellules du tableau (en-tete et donnees) */
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd; /* Ligne separatrice entre les lignes */
+}
+
+/* En-tete du tableau avec fond bleu */
+th {
+    background-color: #477bff;
+    color: white;
+}

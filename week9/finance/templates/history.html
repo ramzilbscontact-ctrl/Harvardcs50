@@ -1,0 +1,34 @@
+<!-- Template de l'historique des transactions - herite du layout de base -->
+{% extends "layout.html" %}
+
+{% block main %}
+<!-- Titre de la page d'historique -->
+<h2>History</h2>
+<!-- Tableau listant toutes les transactions de l'utilisateur -->
+<table>
+    <!-- En-tete du tableau -->
+    <thead>
+        <tr>
+            <th>Symbol</th>
+            <th>Shares</th>
+            <th>Price</th>
+            <th>Transacted</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Boucle Jinja2 : parcourir chaque transaction -->
+        {% for transaction in transactions %}
+        <tr>
+            <!-- Symbole de l'action -->
+            <td>{{ transaction.symbol }}</td>
+            <!-- Nombre de parts (positif = achat, negatif = vente) -->
+            <td>{{ transaction.shares }}</td>
+            <!-- Prix unitaire au moment de la transaction -->
+            <td>{{ transaction.price | usd }}</td>
+            <!-- Date et heure de la transaction -->
+            <td>{{ transaction.transacted }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- Template de base (layout) pour CS50 Finance - toutes les pages en heritent -->
+<html lang="en">
+<head>
+    <!-- Encodage des caracteres -->
+    <meta charset="UTF-8">
+    <!-- Responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre de l'application -->
+    <title>C$50 Finance</title>
+    <!-- Feuille de styles depuis le dossier static -->
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <!-- Barre de navigation qui s'adapte selon l'etat de connexion -->
+    <nav>
+        <!-- Logo/lien vers la page d'accueil -->
+        <a href="/">C$50 Finance</a>
+        <!-- Condition Jinja2 : afficher les liens selon que l'utilisateur est connecte ou non -->
+        {% if session["user_id"] %}
+            <!-- Liens affiches pour les utilisateurs connectes -->
+            <a href="/quote">Quote</a>
+            <a href="/buy">Buy</a>
+            <a href="/sell">Sell</a>
+            <a href="/history">History</a>
+            <a href="/logout">Log Out</a>
+        {% else %}
+            <!-- Liens affiches pour les visiteurs non connectes -->
+            <a href="/register">Register</a>
+            <a href="/login">Log In</a>
+        {% endif %}
+    </nav>
+
+    <!-- Contenu principal de la page -->
+    <main>
+        <!-- Affichage des messages flash (alertes, confirmations, erreurs) -->
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <!-- Chaque message flash est affiche dans une boite d'alerte -->
+                    <div class="alert">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        <!-- Bloc de contenu que les templates enfants remplaceront -->
+        {% block main %}{% endblock %}
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>CS50 Finance</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!-- Template d'achat d'actions - herite du layout de base -->
+{% extends "layout.html" %}
+
+{% block main %}
+<!-- Titre de la page d'achat -->
+<h2>Buy</h2>
+<!-- Formulaire d'achat envoyant les donnees en POST -->
+<form action="/buy" method="post">
+    <!-- Champ pour le symbole boursier de l'action a acheter -->
+    <label for="symbol">Symbol</label>
+    <input name="symbol" type="text" required>
+    <!-- Champ pour le nombre de parts a acheter (minimum 1) -->
+    <label for="shares">Shares</label>
+    <input name="shares" type="number" min="1" required>
+    <!-- Bouton pour confirmer l'achat -->
+    <button type="submit">Buy</button>
+</form>
+{% endblock %}

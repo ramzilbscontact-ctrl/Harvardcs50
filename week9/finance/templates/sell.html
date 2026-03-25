@@ -1,0 +1,23 @@
+<!-- Template de vente d'actions - herite du layout de base -->
+{% extends "layout.html" %}
+
+{% block main %}
+<!-- Titre de la page de vente -->
+<h2>Sell</h2>
+<!-- Formulaire de vente envoyant les donnees en POST -->
+<form action="/sell" method="post">
+    <!-- Liste deroulante des actions que l'utilisateur possede -->
+    <label for="symbol">Symbol</label>
+    <select name="symbol">
+        <!-- Boucle Jinja2 : generer une option pour chaque action detenue -->
+        {% for symbol in symbols %}
+            <option value="{{ symbol.symbol }}">{{ symbol.symbol }}</option>
+        {% endfor %}
+    </select>
+    <!-- Champ pour le nombre de parts a vendre (minimum 1) -->
+    <label for="shares">Shares</label>
+    <input name="shares" type="number" min="1" required>
+    <!-- Bouton pour confirmer la vente -->
+    <button type="submit">Sell</button>
+</form>
+{% endblock %}

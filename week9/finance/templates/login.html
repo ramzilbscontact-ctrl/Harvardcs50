@@ -1,0 +1,18 @@
+<!-- Template de connexion - herite du layout de base -->
+{% extends "layout.html" %}
+
+{% block main %}
+<!-- Titre de la page de connexion -->
+<h2>Log In</h2>
+<!-- Formulaire de connexion envoyant les donnees en POST -->
+<form action="/login" method="post">
+    <!-- Champ pour le nom d'utilisateur -->
+    <label for="username">Username</label>
+    <input name="username" type="text" required>
+    <!-- Champ pour le mot de passe (masque) -->
+    <label for="password">Password</label>
+    <input name="password" type="password" required>
+    <!-- Bouton de soumission -->
+    <button type="submit">Log In</button>
+</form>
+{% endblock %}

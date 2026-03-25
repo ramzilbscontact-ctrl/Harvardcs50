@@ -1,0 +1,15 @@
+<!-- Template de consultation de cotation - herite du layout de base -->
+{% extends "layout.html" %}
+
+{% block main %}
+<!-- Titre de la page de cotation -->
+<h2>Quote</h2>
+<!-- Formulaire pour rechercher le cours d'une action par son symbole -->
+<form action="/quote" method="post">
+    <!-- Champ de saisie du symbole boursier (ex: AAPL pour Apple) -->
+    <label for="symbol">Symbol</label>
+    <input name="symbol" type="text" placeholder="e.g. AAPL" required>
+    <!-- Bouton pour lancer la recherche -->
+    <button type="submit">Quote</button>
+</form>
+{% endblock %}

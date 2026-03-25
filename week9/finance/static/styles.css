@@ -1,0 +1,143 @@
+/* ===========================================
+   Feuille de styles pour CS50 Finance
+   Semaine 9 - Application Flask de trading
+   =========================================== */
+
+/* Reinitialisation universelle des marges, paddings et modele de boite */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styles de base du corps de la page */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f4; /* Fond gris clair */
+    color: #333;
+}
+
+/* === Barre de navigation === */
+nav {
+    background-color: #1a1a2e; /* Fond bleu tres fonce / presque noir */
+    padding: 15px 30px;
+    display: flex; /* Disposition en ligne des liens */
+    gap: 20px; /* Espacement entre les liens */
+    align-items: center; /* Alignement vertical centre */
+}
+
+/* Liens de navigation */
+nav a {
+    color: #e0e0e0; /* Gris clair */
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Premier lien (logo "C$50 Finance") : style distinct */
+nav a:first-child {
+    font-weight: bold;
+    font-size: 20px;
+    color: #00d4aa; /* Vert turquoise pour le logo */
+    margin-right: 20px;
+}
+
+/* Effet au survol des liens de navigation */
+nav a:hover {
+    color: #00d4aa; /* Vert turquoise */
+}
+
+/* === Contenu principal === */
+main {
+    max-width: 800px; /* Largeur maximale pour la lisibilite */
+    margin: 30px auto; /* Centrage horizontal */
+    padding: 20px;
+    background: white; /* Fond blanc */
+    border-radius: 8px; /* Coins arrondis */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Ombre legere */
+}
+
+/* Titres des sections */
+h2 {
+    color: #1a1a2e; /* Bleu fonce */
+    margin-bottom: 20px;
+}
+
+/* === Formulaires (connexion, inscription, achat, vente, cotation) === */
+form {
+    display: flex;
+    flex-direction: column; /* Empiler les elements verticalement */
+    gap: 12px;
+    max-width: 400px; /* Largeur maximale du formulaire */
+}
+
+/* Labels des champs de formulaire */
+label {
+    font-weight: bold;
+}
+
+/* Champs de saisie et listes deroulantes */
+input, select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Boutons d'action */
+button {
+    padding: 10px 20px;
+    background-color: #00d4aa; /* Vert turquoise */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Effet au survol des boutons */
+button:hover {
+    background-color: #00b894; /* Vert turquoise plus fonce */
+}
+
+/* === Tableaux (portefeuille, historique) === */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Fusionner les bordures */
+    margin-top: 10px;
+}
+
+/* Cellules du tableau */
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd; /* Separateur entre les lignes */
+}
+
+/* En-tete du tableau */
+th {
+    background-color: #1a1a2e; /* Fond bleu fonce */
+    color: white;
+}
+
+/* Lignes de total (cash et total general) */
+.total-row {
+    background-color: #f8f8f8; /* Fond gris tres clair pour distinguer */
+}
+
+/* === Messages d'alerte (messages flash) === */
+.alert {
+    background-color: #fff3cd; /* Fond jaune clair */
+    border: 1px solid #ffc107; /* Bordure jaune */
+    color: #856404; /* Texte marron/jaune fonce */
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+/* === Pied de page === */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666; /* Gris moyen */
+    margin-top: 40px;
+}
