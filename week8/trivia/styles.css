@@ -1,0 +1,72 @@
+/* ===========================================
+   Feuille de styles pour le quiz Trivia - CS50
+   Semaine 8
+   =========================================== */
+
+/* Styles de base du corps de la page */
+body {
+    background-color: #fff; /* Fond blanc */
+    color: #333; /* Texte gris fonce */
+    font-family: 'Georgia', serif; /* Police a empattements pour un style classique */
+    margin: 0;
+    padding: 0;
+}
+
+/* En-tete de la page avec le titre du quiz */
+.header {
+    background-color: #477bff; /* Fond bleu */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Conteneur principal centre sur la page */
+.container {
+    max-width: 600px; /* Largeur maximale pour la lisibilite */
+    margin: 20px auto; /* Centrage horizontal */
+    padding: 20px;
+}
+
+/* Sections individuelles (une par question) */
+.section {
+    margin-bottom: 30px;
+}
+
+/* Titre des sections en bleu */
+h2 {
+    color: #477bff;
+}
+
+/* Boutons de reponse */
+button {
+    display: block; /* Affichage en bloc pour occuper toute la largeur */
+    margin: 10px 0;
+    padding: 10px 20px;
+    background-color: #477bff; /* Fond bleu */
+    color: white;
+    border: none; /* Pas de bordure */
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer; /* Curseur en forme de main */
+    font-size: 16px;
+    width: 100%; /* Pleine largeur */
+}
+
+/* Effet au survol des boutons */
+button:hover {
+    background-color: #3a66cc; /* Bleu plus fonce */
+}
+
+/* Champ de saisie pour la reponse libre */
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    width: 100%; /* Pleine largeur */
+    box-sizing: border-box; /* Inclure padding et bordure dans la largeur */
+    margin-bottom: 10px;
+}
+
+/* Style du texte de feedback (Correct!/Incorrect) */
+.feedback {
+    font-weight: bold;
+    font-size: 18px;
+}

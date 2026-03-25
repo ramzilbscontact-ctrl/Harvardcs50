@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Declaration du type de document HTML5 -->
+<html lang="en">
+<head>
+    <!-- Encodage UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Meta viewport pour le responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre de la page de contact -->
+    <title>Contact - My Homepage</title>
+    <!-- Feuille de styles partagee -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barre de navigation - "Contact" est la page active -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <!-- En-tete de la page -->
+    <header>
+        <h1>Contact Me</h1>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+        <section class="intro">
+            <h2>Get In Touch</h2>
+            <!-- Formulaire de contact - la soumission est geree par JavaScript -->
+            <form id="contact-form">
+                <!-- Champ pour le nom, obligatoire -->
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <!-- Champ pour l'email, obligatoire, avec validation du format email -->
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <!-- Zone de texte pour le message, 5 lignes visibles -->
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <!-- Bouton d'envoi du formulaire -->
+                <button type="submit">Send Message</button>
+            </form>
+            <!-- Paragraphe qui affichera le message de confirmation apres soumission -->
+            <p id="form-feedback"></p>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>CS50 Homepage Project</p>
+    </footer>
+
+    <!-- Script JavaScript pour la gestion du formulaire -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- Declaration du type de document HTML5 -->
+<html lang="en">
+<head>
+    <!-- Encodage des caracteres en UTF-8 pour supporter les accents et caracteres speciaux -->
+    <meta charset="UTF-8">
+    <!-- Rendre la page responsive sur les appareils mobiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre de la page affiche dans l'onglet du navigateur -->
+    <title>My Homepage</title>
+    <!-- Lien vers la feuille de styles CSS externe -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barre de navigation avec les liens vers les differentes pages -->
+    <nav>
+        <!-- class="active" indique la page courante -->
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- En-tete de la page avec le titre principal et le sous-titre -->
+    <header>
+        <h1>Welcome to My Homepage</h1>
+        <p>A CS50 Project</p>
+    </header>
+
+    <!-- Contenu principal de la page -->
+    <main>
+        <!-- Section d'introduction qui presente le projet -->
+        <section class="intro">
+            <h2>About This Project</h2>
+            <p>This is my homepage created as part of Harvard's CS50 course.
+               It demonstrates HTML, CSS, and JavaScript fundamentals.</p>
+        </section>
+
+        <!-- Section affichant les competences apprises dans CS50 -->
+        <section class="skills">
+            <h2>Skills Learned in CS50</h2>
+            <!-- Grille de cartes de competences utilisant CSS Grid -->
+            <div class="skill-grid">
+                <!-- Carte pour la programmation en C -->
+                <div class="skill-card">
+                    <h3>C Programming</h3>
+                    <p>Memory management, data structures, and algorithms.</p>
+                </div>
+                <!-- Carte pour Python -->
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Scripting, file I/O, and libraries.</p>
+                </div>
+                <!-- Carte pour SQL -->
+                <div class="skill-card">
+                    <h3>SQL</h3>
+                    <p>Database design and querying.</p>
+                </div>
+                <!-- Carte pour le developpement web -->
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript, and Flask.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page du site -->
+    <footer>
+        <p>CS50 Homepage Project</p>
+    </footer>
+
+    <!-- Inclusion du fichier JavaScript externe -->
+    <script src="script.js"></script>
+</body>
+</html>

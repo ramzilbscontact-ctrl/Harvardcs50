@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- Declaration du type de document HTML5 -->
+<html lang="en">
+<head>
+    <!-- Encodage des caracteres en UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Meta viewport pour le responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre de la page "A propos" -->
+    <title>About - My Homepage</title>
+    <!-- Lien vers la feuille de styles partagee -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barre de navigation - "About" est marque comme page active -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- En-tete de la page -->
+    <header>
+        <h1>About Me</h1>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+        <!-- Section d'introduction avec le parcours CS50 -->
+        <section class="intro">
+            <h2>My CS50 Journey</h2>
+            <p>I started CS50 to learn the fundamentals of computer science. Throughout the course,
+               I've worked with C, Python, SQL, HTML, CSS, JavaScript, and Flask.</p>
+            <h2>What I've Built</h2>
+            <!-- Liste non ordonnee des projets realises pendant le cours -->
+            <ul>
+                <li>Mario pyramid in C and Python</li>
+                <li>Credit card validator using Luhn's algorithm</li>
+                <li>Spell checker with hash tables</li>
+                <li>DNA sequence matcher</li>
+                <li>SQL-based crime investigation</li>
+                <li>This website!</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>CS50 Homepage Project</p>
+    </footer>
+
+    <!-- Script JavaScript partage entre les pages -->
+    <script src="script.js"></script>
+</body>
+</html>

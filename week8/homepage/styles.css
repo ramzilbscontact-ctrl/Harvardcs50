@@ -1,0 +1,167 @@
+/* ===========================================
+   Feuille de styles pour le projet Homepage CS50
+   Semaine 8 - HTML, CSS, JavaScript
+   =========================================== */
+
+/* Reinitialisation universelle : supprime les marges et paddings par defaut
+   et utilise le modele de boite border-box pour simplifier le dimensionnement */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styles de base du corps de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6; /* Hauteur de ligne pour une meilleure lisibilite */
+    color: #333; /* Couleur du texte : gris fonce */
+    background-color: #f4f4f4; /* Fond gris clair */
+}
+
+/* === Barre de navigation === */
+nav {
+    background-color: #2c3e50; /* Fond bleu fonce */
+    padding: 15px;
+    text-align: center;
+}
+
+/* Liens dans la navigation */
+nav a {
+    color: white;
+    text-decoration: none; /* Supprime le soulignement des liens */
+    margin: 0 20px; /* Espacement horizontal entre les liens */
+    font-size: 18px;
+    padding: 5px 10px;
+    border-radius: 4px; /* Coins arrondis */
+}
+
+/* Effet au survol et style du lien actif */
+nav a:hover, nav a.active {
+    background-color: #3498db; /* Fond bleu plus clair au survol */
+}
+
+/* === En-tete de la page === */
+header {
+    background: linear-gradient(135deg, #3498db, #2c3e50); /* Degrade diagonal bleu */
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Titre principal dans l'en-tete */
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+/* === Contenu principal === */
+main {
+    max-width: 900px; /* Largeur maximale pour la lisibilite */
+    margin: 30px auto; /* Centrage horizontal */
+    padding: 0 20px;
+}
+
+/* === Section d'introduction === */
+/* Carte blanche avec ombre portee pour les sections de contenu */
+.intro {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Ombre legere */
+}
+
+/* Titre dans les sections d'introduction */
+.intro h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+/* Liste dans la section intro (page About) */
+.intro ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+/* Elements de liste */
+.intro li {
+    margin-bottom: 8px;
+}
+
+/* === Grille de competences === */
+/* Utilise CSS Grid avec des colonnes responsives qui s'adaptent automatiquement */
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px; /* Espacement entre les cartes */
+    margin-top: 20px;
+}
+
+/* Cartes individuelles de competences */
+.skill-card {
+    background: #ecf0f1; /* Fond gris tres clair */
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s; /* Animation fluide au survol */
+}
+
+/* Animation au survol des cartes : deplacement vers le haut avec ombre */
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Titre dans les cartes de competences */
+.skill-card h3 {
+    color: #3498db; /* Bleu pour les titres */
+    margin-bottom: 10px;
+}
+
+/* === Formulaire de contact === */
+/* Disposition en colonne avec espacement */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels du formulaire */
+form label {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Champs de saisie et zone de texte */
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ddd; /* Bordure gris clair */
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Bouton d'envoi du formulaire */
+form button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer; /* Curseur en forme de main */
+}
+
+/* Effet au survol du bouton */
+form button:hover {
+    background-color: #2980b9; /* Bleu plus fonce */
+}
+
+/* === Pied de page === */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 40px;
+}
